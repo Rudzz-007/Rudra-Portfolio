@@ -1,0 +1,15 @@
+#certificates h2{font-size:clamp(44px,8vw,160px);margin-bottom:36px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:30px}
+.filters button{font-size:14px;padding:10px 17px}
+.filters button[aria-pressed=true]{background:var(--l);border-color:var(--l);color:#090a09}
+.credentials{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.credential{display:flex;flex-direction:column;gap:22px;background:#101410e8;border:1px solid #343934;padding:clamp(20px,2.2vw,40px);transition:transform .3s,border-color .3s}
+.credential:hover,.credential:focus-visible{transform:translateY(-4px);border-color:var(--l)}
+.credential[hidden]{display:none}
+.credential strong{font-size:clamp(21px,2vw,34px);letter-spacing:-.035em;line-height:1.13;font-weight:500}
+.credential small,.credential em{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+.credential small{font-size:11px;letter-spacing:1px;color:#b7bcb6}
+.credential em{margin-top:auto;font:14px Arial;color:#bec2bb}
+.credential em b{font-weight:400}
+@media(max-width:800px){.credentials{grid-template-columns:1fr}.filters button{padding:9px 13px;font-size:13px}}
+@media(max-width:600px){header nav{position:absolute;top:calc(100% + 14px);width:100%;justify-content:space-between;gap:4px}header{top:15px}.intro{top:max(15%,98px)}}
